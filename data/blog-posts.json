@@ -3670,5 +3670,207 @@
     ]
    }
   }
+ },
+ {
+  "slug": "email-automation-small-business-starter-guide",
+  "date": "2026-11-29",
+  "category": "automation",
+  "image": "",
+  "translations": {
+   "en": {
+    "title": "Email Automation for Small Business: A Starter Guide",
+    "excerpt": "Set up welcome, follow-up and reminder emails once, then let them work for you. A practical starter guide to email automation for small business.",
+    "content": [
+     {
+      "type": "paragraph",
+      "text": "Most small businesses do not lose customers because their offer is weak. They lose them in the gaps: the enquiry answered two days late, the quote nobody followed up, the happy customer who never heard from the business again. Email automation closes those gaps. It sends the right message at the right moment, without you having to remember every single one."
+     },
+     {
+      "type": "heading",
+      "text": "What email automation actually is"
+     },
+     {
+      "type": "paragraph",
+      "text": "Email automation means setting up messages in advance that are sent automatically when something happens: someone joins your list, places an order, books an appointment, or has not bought anything for a while. You write each message once, choose the trigger and the timing, and the system does the sending. It is not about sending more email. It is about sending the emails you already mean to send, on time, every time."
+     },
+     {
+      "type": "heading",
+      "text": "Start with the messages you already send"
+     },
+     {
+      "type": "paragraph",
+      "text": "Do not begin with a complicated marketing plan. Begin with the emails you already write again and again: the welcome message, the answer to a quote request, the reminder before an appointment, the thank-you after a purchase. If you have typed the same message three times, it is a candidate for automation. List those messages first. That list is your automation plan, and it keeps the project small, useful and honest."
+     },
+     {
+      "type": "heading",
+      "text": "Build a clean list before you automate anything"
+     },
+     {
+      "type": "paragraph",
+      "text": "Automation only works if the list behind it is clean. Ask for permission before adding anyone, and say clearly what they will receive and how often. Keep one list, not five spreadsheets, and remove addresses that bounce or belong to people who asked to leave. A small list of people who asked to hear from you will always beat a large list of people who did not: they open your emails, they reply, and they do not mark you as spam."
+     },
+     {
+      "type": "heading",
+      "text": "The first three sequences worth setting up"
+     },
+     {
+      "type": "paragraph",
+      "text": "If you set up only three sequences, make them these. Each one covers a moment where small businesses commonly lose sales through silence."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Welcome sequence: a short series for new subscribers or customers that introduces your business, sets expectations, and points to the next step.",
+       "Follow-up sequence: a polite reminder after a quote, enquiry or abandoned order, sent a few days later, then once more if there is still no reply.",
+       "Reactivation sequence: a friendly message to customers who have not bought or booked in a while, reminding them you exist and what is new."
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Keep each sequence short. Two or three messages are enough to start. Every message should have one job, one clear next step, and an easy way to reply or unsubscribe. You can add more later, once you can see what the first messages actually do."
+     },
+     {
+      "type": "heading",
+      "text": "Write emails people actually open"
+     },
+     {
+      "type": "paragraph",
+      "text": "Automated does not have to mean robotic. Write the way you would write to one customer: a clear subject line that says what is inside, short paragraphs, and one call to action instead of five. Use the customer's name if your system supports it, sign with a real name, and send from an address people can reply to. A message that sounds like a person gets answers; a message that sounds like a billboard gets deleted."
+     },
+     {
+      "type": "heading",
+      "text": "Measure, then improve one thing at a time"
+     },
+     {
+      "type": "paragraph",
+      "text": "After a sequence has run for a few weeks, look at three numbers: how many people opened, how many clicked or replied, and how many unsubscribed. If opens are low, test a clearer subject line. If people open but do not act, make the next step simpler. Change one thing at a time, or you will never know what worked. Small, steady improvements beat a complete redesign every month."
+     },
+     {
+      "type": "heading",
+      "text": "What to avoid"
+     },
+     {
+      "type": "paragraph",
+      "text": "Avoid buying email lists, hiding the unsubscribe link, and sending daily messages to people who expected monthly ones. Avoid automating a process that is broken: if your quote itself is confusing, an automated follow-up will only send the confusion faster. Fix the message first, then automate it. And check your sequences every few months, because prices, opening hours and offers change, and an old automated email can quietly become a wrong one."
+     },
+     {
+      "type": "paragraph",
+      "text": "Email automation will not fix a weak offer, and it will not replace good service. What it does is make sure your good service is never undone by a forgotten follow-up. Start with one sequence, keep it short and honest, and let it work while you get on with running the business."
+     },
+     {
+      "type": "paragraph",
+      "text": [
+       {
+        "text": "Not sure which messages to automate first? Tell us about your business on "
+       },
+       {
+        "text": "our contact page",
+        "href": "/contact.html"
+       },
+       {
+        "text": " and we will help you map the first sequences worth setting up."
+       }
+      ]
+     }
+    ]
+   },
+   "fr": {
+    "title": "Automatisation des e-mails pour PME : guide de départ",
+    "excerpt": "Configurez une fois vos e-mails de bienvenue, de relance et de rappel, puis laissez-les travailler pour vous. Un guide pratique pour démarrer.",
+    "content": [
+     {
+      "type": "paragraph",
+      "text": "La plupart des petites entreprises ne perdent pas leurs clients parce que leur offre est faible. Elles les perdent dans les silences : la demande restée deux jours sans réponse, le devis que personne n'a relancé, le client satisfait qui n'a plus jamais eu de nouvelles. L'automatisation des e-mails comble ces silences. Elle envoie le bon message au bon moment, sans que vous ayez à vous souvenir de chacun."
+     },
+     {
+      "type": "heading",
+      "text": "Ce qu'est vraiment l'automatisation des e-mails"
+     },
+     {
+      "type": "paragraph",
+      "text": "Automatiser ses e-mails, c'est préparer à l'avance des messages qui partiront automatiquement quand un événement se produit : une inscription à votre liste, une commande, une réservation, ou une longue période sans achat. Vous écrivez chaque message une fois, vous choisissez le déclencheur et le délai, et le système se charge de l'envoi. Il ne s'agit pas d'envoyer plus d'e-mails, mais d'envoyer à temps, à chaque fois, ceux que vous aviez déjà l'intention d'envoyer."
+     },
+     {
+      "type": "heading",
+      "text": "Commencez par les messages que vous envoyez déjà"
+     },
+     {
+      "type": "paragraph",
+      "text": "Ne commencez pas par un plan marketing compliqué. Commencez par les e-mails que vous écrivez déjà sans cesse : le message de bienvenue, la réponse à une demande de devis, le rappel avant un rendez-vous, le remerciement après un achat. Si vous avez tapé trois fois le même message, il peut être automatisé. Dressez d'abord cette liste : c'est votre plan d'automatisation, et il garde le projet petit, utile et honnête."
+     },
+     {
+      "type": "heading",
+      "text": "Construisez une liste propre avant d'automatiser"
+     },
+     {
+      "type": "paragraph",
+      "text": "L'automatisation ne fonctionne que si la liste derrière est propre. Demandez la permission avant d'ajouter qui que ce soit, et dites clairement ce que la personne recevra et à quelle fréquence. Gardez une seule liste, pas cinq tableurs, et retirez les adresses qui reviennent en erreur ou celles des personnes qui ont demandé à partir. Une petite liste de personnes qui ont demandé à vous entendre vaudra toujours mieux qu'une grande liste de personnes qui ne l'ont pas demandé : elles ouvrent vos e-mails, elles répondent, et elles ne vous signalent pas comme spam."
+     },
+     {
+      "type": "heading",
+      "text": "Les trois premières séquences à mettre en place"
+     },
+     {
+      "type": "paragraph",
+      "text": "Si vous ne mettez en place que trois séquences, choisissez celles-ci. Chacune couvre un moment où les petites entreprises perdent souvent des ventes par simple silence."
+     },
+     {
+      "type": "list",
+      "items": [
+       "Séquence de bienvenue : une courte série pour les nouveaux inscrits ou clients, qui présente votre entreprise, fixe les attentes et indique la prochaine étape.",
+       "Séquence de relance : un rappel poli après un devis, une demande ou une commande abandonnée, envoyé quelques jours plus tard, puis une dernière fois sans réponse.",
+       "Séquence de réactivation : un message amical aux clients qui n'ont rien acheté ni réservé depuis un moment, pour leur rappeler que vous existez et ce qui a changé."
+      ]
+     },
+     {
+      "type": "paragraph",
+      "text": "Gardez chaque séquence courte : deux ou trois messages suffisent pour commencer. Chaque message doit avoir un seul objectif, une prochaine étape claire, et un moyen simple de répondre ou de se désinscrire. Vous pourrez en ajouter plus tard, une fois que vous verrez ce que les premiers messages produisent réellement."
+     },
+     {
+      "type": "heading",
+      "text": "Écrivez des e-mails que l'on ouvre vraiment"
+     },
+     {
+      "type": "paragraph",
+      "text": "Automatisé ne veut pas dire robotique. Écrivez comme vous écririez à un seul client : un objet clair qui dit ce que contient le message, des paragraphes courts, et un seul appel à l'action au lieu de cinq. Utilisez le prénom du client si votre système le permet, signez avec un vrai nom, et envoyez depuis une adresse à laquelle on peut répondre. Un message qui ressemble à une personne reçoit des réponses ; un message qui ressemble à une affiche part à la corbeille."
+     },
+     {
+      "type": "heading",
+      "text": "Mesurez, puis améliorez une chose à la fois"
+     },
+     {
+      "type": "paragraph",
+      "text": "Après quelques semaines de fonctionnement, regardez trois chiffres : combien de personnes ont ouvert, combien ont cliqué ou répondu, et combien se sont désinscrites. Si les ouvertures sont faibles, testez un objet plus clair. Si les gens ouvrent sans agir, simplifiez la prochaine étape. Changez une seule chose à la fois, sinon vous ne saurez jamais ce qui a fonctionné. De petites améliorations régulières valent mieux qu'une refonte complète chaque mois."
+     },
+     {
+      "type": "heading",
+      "text": "Ce qu'il faut éviter"
+     },
+     {
+      "type": "paragraph",
+      "text": "Évitez d'acheter des listes d'e-mails, de cacher le lien de désinscription et d'envoyer chaque jour des messages à des personnes qui en attendaient un par mois. Évitez aussi d'automatiser un processus défaillant : si votre devis est lui-même confus, une relance automatisée ne fera qu'envoyer la confusion plus vite. Corrigez d'abord le message, puis automatisez-le. Et relisez vos séquences tous les quelques mois, car les prix, les horaires et les offres changent, et un vieil e-mail automatisé peut discrètement devenir un e-mail faux."
+     },
+     {
+      "type": "paragraph",
+      "text": "L'automatisation des e-mails ne corrigera pas une offre faible et ne remplacera pas un bon service. Elle garantit simplement que votre bon service ne sera jamais annulé par un suivi oublié. Commencez par une seule séquence, courte et honnête, et laissez-la travailler pendant que vous vous occupez de votre entreprise."
+     },
+     {
+      "type": "paragraph",
+      "text": [
+       {
+        "text": "Vous ne savez pas quels messages automatiser en premier ? Parlez-nous de votre entreprise via "
+       },
+       {
+        "text": "notre page de contact",
+        "href": "/contact.html"
+       },
+       {
+        "text": " et nous vous aiderons à définir les premières séquences à mettre en place."
+       }
+      ]
+     }
+    ]
+   }
+  }
  }
 ]
