@@ -1,8 +1,8 @@
 // Blog cards: the list on blog.html (with category filter) and "Latest articles" on the home page.
 
-import { getLanguage, translate } from "./translator.js?v=50f422cc";
-import { categories, formatDate, loadPosts, localize, postUrl } from "./blog-data.js?v=50f422cc";
-import { whenNear } from "./scroll-effects.js?v=50f422cc";
+import { getLanguage, translate } from "./translator.js?v=82b9f160";
+import { categories, formatDate, loadPosts, localize, postUrl } from "./blog-data.js?v=82b9f160";
+import { whenNear } from "./scroll-effects.js?v=82b9f160";
 
 const categoryIcons = {
   "community-management": "users",

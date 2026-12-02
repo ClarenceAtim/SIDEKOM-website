@@ -4,7 +4,7 @@
 // Both give the same shape: { slug, date: "YYYY-MM-DD", category, image, translations: { fr: { title, excerpt, content }, ... } }.
 
 import { settings } from "./settings.js";
-import { sanityEnabled, sanityImage, sanityQuery } from "./sanity.js?v=50f422cc";
+import { sanityEnabled, sanityImage, sanityQuery } from "./sanity.js?v=82b9f160";
 
 const FALLBACK_SOURCE = "/data/blog-posts.json";
 

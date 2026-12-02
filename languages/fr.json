@@ -6,7 +6,7 @@
     },
     "services": {
       "title": "Nos services de communication | SIDEKOM",
-      "description": "Communication externe et interne, communication digitale, développement commercial et conversion : découvrez les quatre pôles d'expertise de SIDEKOM."
+      "description": "Communication externe et interne, communication digitale, développement commercial, conversion et Borrow My Eyes : découvrez les services de SIDEKOM, dont les vérifications sur le terrain à Douala et au Cameroun."
     },
     "events": {
       "title": "Événements et conférences | SIDEKOM",
@@ -79,8 +79,8 @@
   },
   "services": {
     "eyebrow": "Nos services",
-    "title": "Quatre pôles pour répondre à l'ensemble des besoins de votre entreprise",
-    "text": "Du message à la vente, chaque pôle s'appuie sur la même logique : relier la communication à la performance.",
+    "title": "Quatre pôles pour votre entreprise, plus Borrow My Eyes pour vérifier sur le terrain",
+    "text": "Du message à la vente, chaque pôle relie la communication à la performance. Et quand vous ne pouvez pas être sur place, Borrow My Eyes vérifie pour vous.",
     "external": {
       "title": "Communication externe",
       "text": "Construire, renforcer et protéger l'image de votre entreprise auprès de ses publics.",
@@ -138,6 +138,18 @@
         "Techniques de conversion",
         "Formation des équipes commerciales",
         "Optimisation du parcours client"
+      ]
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — vérifications sur le terrain",
+      "text": "Vous ne pouvez pas toujours être sur place. SIDEKOM envoie une personne indépendante vérifier, photographier et vous rapporter exactement ce qu'elle a vu à Douala et au Cameroun.",
+      "cta": "Demander une vérification sur WhatsApp",
+      "list": [
+        "Marchandises et livraisons — arrivée, quantité et état vérifiés avant de payer le solde",
+        "Terrain et construction — visite du chantier, photos des matériaux et de l'avancement réel",
+        "Visites familiales — passage en personne, nouvelles rassurantes et photo ou vidéo si la famille est d'accord",
+        "Courses et achats — achats au marché ou en boutique, prix et reçus photographiés",
+        "Rapport honnête — photos, vidéo ou appel vidéo en direct, prix convenu avant chaque visite"
       ]
     }
   },

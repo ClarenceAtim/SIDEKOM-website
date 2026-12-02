@@ -21,7 +21,7 @@ export function pickInitialLanguage() {
 
 async function loadDictionary(code) {
   if (!cache[code]) {
-    const response = await fetch(`/languages/${code}.json?v=50f422cc`);
+    const response = await fetch(`/languages/${code}.json?v=82b9f160`);
     if (!response.ok) throw new Error(`Missing language file: ${code}`);
     cache[code] = await response.json();
   }

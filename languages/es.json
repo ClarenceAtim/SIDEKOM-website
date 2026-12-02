@@ -6,7 +6,7 @@
     },
     "services": {
       "title": "Nuestros servicios de comunicación | SIDEKOM",
-      "description": "Comunicación externa e interna, comunicación digital, desarrollo comercial y conversión: descubra las cuatro áreas de experiencia de SIDEKOM."
+      "description": "Comunicación externa e interna, comunicación digital, desarrollo comercial, conversión y Borrow My Eyes: descubra los servicios de SIDEKOM, incluidas verificaciones sobre el terreno en Duala y Camerún."
     },
     "events": {
       "title": "Eventos y conferencias | SIDEKOM",
@@ -79,8 +79,8 @@
   },
   "services": {
     "eyebrow": "Nuestros servicios",
-    "title": "Cuatro áreas para cubrir todas las necesidades de su empresa",
-    "text": "Del mensaje a la venta, cada área sigue la misma lógica: conectar la comunicación con el rendimiento.",
+    "title": "Cuatro áreas para su empresa, más Borrow My Eyes para verificaciones sobre el terreno",
+    "text": "Del mensaje a la venta, cada área conecta la comunicación con el rendimiento. Y cuando no puede estar allí, Borrow My Eyes verifica por usted.",
     "external": {
       "title": "Comunicación externa",
       "text": "Construir, reforzar y proteger la imagen de su empresa ante sus públicos.",
@@ -138,6 +138,18 @@
         "Técnicas de conversión",
         "Formación de equipos comerciales",
         "Optimización del recorrido del cliente"
+      ]
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — verificaciones sobre el terreno",
+      "text": "No siempre puede estar allí. SIDEKOM envía a una persona independiente para verificar, fotografiar e informarle exactamente de lo que vio en Duala y Camerún.",
+      "cta": "Solicitar una verificación por WhatsApp",
+      "list": [
+        "Mercancías y entregas: llegada, cantidad y estado verificados antes de pagar el saldo",
+        "Terrenos y construcción: visita a la obra, fotos de materiales y del avance real",
+        "Visitas familiares: visita en persona, noticias tranquilizadoras y foto o video si la familia acepta",
+        "Recados y compras: compras en el mercado o en tiendas, con precios y recibos fotografiados",
+        "Informe honesto: fotos, video o videollamada en directo, precio acordado antes de cada visita"
       ]
     }
   },

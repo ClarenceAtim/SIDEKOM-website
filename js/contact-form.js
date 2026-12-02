@@ -1,7 +1,7 @@
 // Contact form: validation, sending, and pre-selection from ?pack= and ?need= in the link.
 
 import { settings } from "./settings.js";
-import { getLanguage, translate } from "./translator.js?v=50f422cc";
+import { getLanguage, translate } from "./translator.js?v=82b9f160";
 
 export function setupContactForm() {
   const form = document.querySelector("[data-contact-form]");

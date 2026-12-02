@@ -6,7 +6,7 @@
     },
     "services": {
       "title": "Our communication services | SIDEKOM",
-      "description": "External and internal communication, digital communication, business development and conversion: discover SIDEKOM's four areas of expertise."
+      "description": "External and internal communication, digital communication, business development, conversion and Borrow My Eyes: discover SIDEKOM's services, including on-the-ground checks in Douala and Cameroon."
     },
     "events": {
       "title": "Events and conferences | SIDEKOM",
@@ -79,8 +79,8 @@
   },
   "services": {
     "eyebrow": "Our services",
-    "title": "Four areas of expertise to cover every need of your business",
-    "text": "From message to sale, each area follows the same logic: connecting communication to performance.",
+    "title": "Four business areas, plus Borrow My Eyes for on-the-ground checks",
+    "text": "From message to sale, each area connects communication to performance. And when you cannot be there, Borrow My Eyes checks for you.",
     "external": {
       "title": "External communication",
       "text": "Build, strengthen and protect your company's image with its audiences.",
@@ -138,6 +138,18 @@
         "Conversion techniques",
         "Sales team training",
         "Customer journey optimization"
+      ]
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — on-the-ground checks",
+      "text": "You cannot always be there. SIDEKOM sends an independent person to check, photograph and report back exactly what they saw in Douala and Cameroon.",
+      "cta": "Request a check on WhatsApp",
+      "list": [
+        "Goods and deliveries — arrival, quantity and condition checked before you pay the balance",
+        "Land and construction — site visit, photos of materials and real progress",
+        "Family check-ins — an in-person visit, reassuring news and a photo or video if the family agrees",
+        "Errands and shopping — market or shop purchases, with prices and receipts photographed",
+        "Honest report — photos, video or a live video call, price agreed before every visit"
       ]
     }
   },

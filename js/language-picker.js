@@ -1,7 +1,7 @@
 // The language dropdown in the header (accessible listbox, works with mouse, touch and keyboard).
 
 import { settings } from "./settings.js";
-import { getLanguage, setLanguage } from "./translator.js?v=50f422cc";
+import { getLanguage, setLanguage } from "./translator.js?v=82b9f160";
 
 export function setupLanguagePicker() {
   const picker = document.querySelector("[data-language-picker]");

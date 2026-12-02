@@ -6,7 +6,7 @@
     },
     "services": {
       "title": "Os nossos serviços de comunicação | SIDEKOM",
-      "description": "Comunicação externa e interna, comunicação digital, desenvolvimento comercial e conversão: descubra as quatro áreas de especialização da SIDEKOM."
+      "description": "Comunicação externa e interna, comunicação digital, desenvolvimento comercial, conversão e Borrow My Eyes: descubra os serviços da SIDEKOM, incluindo verificações no terreno em Douala e nos Camarões."
     },
     "events": {
       "title": "Eventos e conferências | SIDEKOM",
@@ -79,8 +79,8 @@
   },
   "services": {
     "eyebrow": "Os nossos serviços",
-    "title": "Quatro áreas para responder a todas as necessidades da sua empresa",
-    "text": "Da mensagem à venda, cada área segue a mesma lógica: ligar a comunicação ao desempenho.",
+    "title": "Quatro áreas para a sua empresa, mais Borrow My Eyes para verificações no terreno",
+    "text": "Da mensagem à venda, cada área liga a comunicação ao desempenho. E quando não pode estar presente, Borrow My Eyes verifica por si.",
     "external": {
       "title": "Comunicação externa",
       "text": "Construir, reforçar e proteger a imagem da sua empresa junto dos seus públicos.",
@@ -138,6 +138,18 @@
         "Técnicas de conversão",
         "Formação de equipas comerciais",
         "Otimização do percurso do cliente"
+      ]
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — verificações no terreno",
+      "text": "Nem sempre pode estar presente. A SIDEKOM envia uma pessoa independente para verificar, fotografar e relatar exatamente o que viu em Douala e nos Camarões.",
+      "cta": "Pedir uma verificação no WhatsApp",
+      "list": [
+        "Mercadorias e entregas — chegada, quantidade e estado verificados antes de pagar o saldo",
+        "Terrenos e construção — visita à obra, fotos dos materiais e do progresso real",
+        "Visitas familiares — visita presencial, notícias tranquilizadoras e foto ou vídeo se a família concordar",
+        "Recados e compras — compras no mercado ou em lojas, com preços e recibos fotografados",
+        "Relatório honesto — fotos, vídeo ou videochamada ao vivo, preço acordado antes de cada visita"
       ]
     }
   },
