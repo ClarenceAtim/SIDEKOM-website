@@ -2,11 +2,11 @@
 // - home page: "Témoignages" ([data-testimonials])
 // - events.html: "Nos événements", upcoming first, then past ([data-events-list])
 
-import { getLanguage, translate } from "./translator.js?v=82b9f160";
-import { pickLanguage, sanityImage, sanityQuery } from "./sanity.js?v=82b9f160";
-import { el, icon } from "./blog.js?v=82b9f160";
-import { formatDate } from "./blog-data.js?v=82b9f160";
-import { whenNear } from "./scroll-effects.js?v=82b9f160";
+import { getLanguage, translate } from "./translator.js?v=4da7e599";
+import { pickLanguage, sanityImage, sanityQuery } from "./sanity.js?v=4da7e599";
+import { el, icon } from "./blog.js?v=4da7e599";
+import { formatDate } from "./blog-data.js?v=4da7e599";
+import { whenNear } from "./scroll-effects.js?v=4da7e599";
 
 const TESTIMONIALS_QUERY = `*[_type == "testimonial" && defined(name) && defined(quote.fr)]
   | order(_createdAt desc)[0...6] { _id, name, role, company, quote, photo }`;

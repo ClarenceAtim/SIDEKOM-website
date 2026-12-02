@@ -33,6 +33,10 @@
     },
     "notFound": {
       "title": "Página no encontrada | SIDEKOM"
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — verificaciones en Duala y Camerún | SIDEKOM",
+      "description": "Borrow My Eyes de SIDEKOM: verificaciones independientes de mercancías, terrenos, obras, visitas familiares y recados en Duala y Camerún, con informe en foto y video."
     }
   },
   "a11y": {
@@ -150,7 +154,8 @@
         "Visitas familiares: visita en persona, noticias tranquilizadoras y foto o video si la familia acepta",
         "Recados y compras: compras en el mercado o en tiendas, con precios y recibos fotografiados",
         "Informe honesto: fotos, video o videollamada en directo, precio acordado antes de cada visita"
-      ]
+      ],
+      "more": "Ver la página completa de Borrow My Eyes"
     }
   },
   "method": {
@@ -406,5 +411,142 @@
     "title": "Página no encontrada",
     "text": "La página que busca no existe o se ha movido.",
     "button": "Volver al inicio"
+  },
+  "borrowPage": {
+    "eyebrow": "Servicio SIDEKOM · Duala, Camerún",
+    "title": "Borrow My Eyes — nuestros ojos sobre el terreno, para usted",
+    "lead": "No siempre puede estar allí. SIDEKOM envía a una persona independiente para verificar, fotografiar e informarle exactamente de lo que vio: nada añadido, nada oculto.",
+    "points": [
+      "Persona independiente",
+      "Pruebas en foto y video",
+      "Videollamada en directo durante la visita"
+    ],
+    "primaryCta": "Solicitar una verificación por WhatsApp",
+    "secondaryCta": "Ver cómo funciona",
+    "checksEyebrow": "Qué podemos verificar",
+    "checksTitle": "Cuatro verificaciones, explicadas con claridad",
+    "checksText": "Cada visita se prepara con usted: qué mirar, qué fotografiar y qué recibirá en el informe.",
+    "cargo": {
+      "title": "Mercancías y entregas",
+      "text": "Compró mercancías y un agente de carga en Duala dice que llegaron. Vamos en persona antes de que pague el saldo.",
+      "list": [
+        "Las mercancías están físicamente allí, no solo “en camino”",
+        "Cantidad contada frente a su lista y documentos",
+        "Estado verificado: daños, agua, cajas abiertas",
+        "Sellos, etiquetas y marcas fotografiados de cerca"
+      ],
+      "note": "Después decide con hechos reales, antes de pagar más."
+    },
+    "property": {
+      "title": "Terrenos y construcción",
+      "text": "Está pagando una casa que no puede ver o comprando un terreno que nunca pisó. Vamos al terreno u obra y le mostramos lo que realmente hay.",
+      "list": [
+        "El terreno existe donde dicen, confirmado en persona",
+        "Avance comparado con lo que le dijeron y facturaron",
+        "Materiales en la obra fotografiados: bloques, cemento, techo",
+        "Video completo del recorrido, no un solo ángulo"
+      ],
+      "note": "El constructor envía su mejor ángulo. Nosotros enviamos todos."
+    },
+    "family": {
+      "title": "Visitas familiares",
+      "text": "Un ser querido no contesta el teléfono y usted está lejos. Vamos a la casa, comprobamos que está bien y le informamos el mismo día.",
+      "list": [
+        "Visita real al domicilio, en persona",
+        "Cómo está, en palabras claras: salud, ánimo, la casa",
+        "Foto o video corto juntos, si la familia acepta",
+        "Cualquier mensaje transmitido palabra por palabra"
+      ],
+      "note": "Visita respetuosa, explicando que venimos de su parte."
+    },
+    "errands": {
+      "title": "Recados y compras",
+      "text": "Necesita comprar, recoger o entregar algo, pero está trabajando o en el extranjero. Envíe la lista: compramos, mostramos los recibos y entregamos en el lugar correcto.",
+      "list": [
+        "Su lista comprada en el mercado o tienda que elija",
+        "Precios y recibos fotografiados por cada artículo",
+        "Productos mostrados en foto antes del pago cuando sea posible",
+        "Entrega en su casa, oficina o a un familiar"
+      ],
+      "note": "Cada gasto de compra queda respaldado por un recibo o foto."
+    },
+    "howEyebrow": "Cómo funciona",
+    "howTitle": "Tres pasos, y usted lo ve por sí mismo",
+    "step1": {
+      "title": "Díganos qué verificar",
+      "text": "Escríbanos qué es, dónde está y qué le preocupa. Acordamos la visita y el precio con usted antes de ir."
+    },
+    "step2": {
+      "title": "Vamos, miramos y grabamos",
+      "text": "Una persona de SIDEKOM va en persona, fotografía y filma. También puede unirse por videollamada mientras está allí."
+    },
+    "step3": {
+      "title": "Recibe el informe honesto",
+      "text": "Un informe claro de exactamente lo que vimos —lo bueno y lo malo— con las fotos y el video de la visita."
+    },
+    "priceTitle": "El precio se acuerda antes de cada visita.",
+    "priceText": "Sin lista de precios y sin sorpresas: usted confirma el precio por WhatsApp antes de que vayamos, y nunca paga una visita no acordada.",
+    "reportEyebrow": "Qué recibe",
+    "reportTitle": "Pruebas, no solo promesas",
+    "reportText": "Cualquiera puede decir “todo está bien” por teléfono. Nosotros le enviamos la evidencia. El ejemplo siguiente muestra el formato del informe; no es una visita real.",
+    "reportCardTitle": "Borrow My Eyes — informe de visita",
+    "reportCardMeta": "Verificación de carga · Duala · Formato de ejemplo",
+    "reportBadge": "Ejemplo",
+    "reportList": [
+      "Mercancías encontradas en el almacén del agente, como declarado",
+      "Cajas contadas una por una frente a la lista",
+      "Dos cajas dañadas por agua, fotografiadas de cerca",
+      "Videollamada en directo desde el almacén"
+    ],
+    "reportFoot": "Informado exactamente como se vio: fotos, video e informe escrito.",
+    "whoEyebrow": "Para quién",
+    "whoTitle": "Pensado para personas lejos de lo que les importa",
+    "diaspora": {
+      "title": "La diáspora",
+      "text": "Está en el extranjero construyendo una casa, comprando un terreno o enviando bienes a casa. Necesita ojos que respondan solo ante usted."
+    },
+    "importers": {
+      "title": "Importadores y comerciantes",
+      "text": "Sus mercancías llegan a Duala mientras usted está en otro lugar. Confirmamos llegada, cantidad y estado antes de que se mueva el dinero."
+    },
+    "busy": {
+      "title": "Personas ocupadas en Camerún",
+      "text": "Está trabajando y no puede salir a ver un lugar, recoger un paquete o comprar algo. Vamos nosotros; usted conserva su día."
+    },
+    "families": {
+      "title": "Familias alejadas",
+      "text": "Un padre o madre no contesta y usted está a miles de kilómetros. Vamos a la casa, comprobamos que está bien y se lo contamos el mismo día."
+    },
+    "faqEyebrow": "Preguntas frecuentes",
+    "faqTitle": "Antes de pedir nuestros ojos",
+    "q1": {
+      "question": "¿Qué zonas cubren?",
+      "answer": "Duala es nuestra base y donde nos movemos más rápido. Para verificaciones en otro lugar de Camerún, escríbanos: le diremos con honestidad si podemos cubrirlas y cuánto tardaría."
+    },
+    "q2": {
+      "question": "¿Cuánto cuesta?",
+      "answer": "Depende del lugar, la duración y si quiere videollamada en directo. El precio se acuerda antes de cada visita: díganos qué verificar y lo confirmamos antes de ir."
+    },
+    "q3": {
+      "question": "¿Cómo pago desde el extranjero?",
+      "answer": "El método de pago se confirma por WhatsApp antes de la visita. Usted paga antes de la visita y recibe un recibo; nada empieza hasta acordar precio y pago."
+    },
+    "q4": {
+      "question": "¿Puedo mirar en directo durante la visita?",
+      "answer": "Sí. Nuestra persona puede hacer una videollamada desde la obra, el almacén o la casa, para que vea lo que ella ve y pregunte en el momento. Después también recibe el informe y las grabaciones."
+    },
+    "q5": {
+      "question": "¿Por qué no pedirlo a la familia?",
+      "answer": "La familia puede suavizar malas noticias, estar ocupada o formar parte del proyecto que usted verifica. Somos independientes: no conocemos al constructor, vendedor ni agente, y el informe va solo a usted."
+    },
+    "q6": {
+      "question": "¿Qué recibo después de la visita?",
+      "answer": "Un informe escrito de exactamente lo que vimos, con fotos y video fechados. Si encontramos un problema —mercancías dañadas, trabajo no hecho, una casa distinta de las fotos recibidas— va en el informe, con evidencia de cerca."
+    },
+    "ctaTitle": "¿Necesita ojos en Duala?",
+    "ctaText": "Envíenos la dirección y lo que quiere ver por WhatsApp. Iremos a mirar, y usted lo verá a través de nuestros ojos.",
+    "ctaWhatsapp": "Escribir por WhatsApp",
+    "ctaEmail": "Enviar un correo",
+    "ctaNote": "Borrow My Eyes es un servicio de SIDEKOM en Duala, Camerún. El precio se acuerda antes de cada visita."
   }
 }
