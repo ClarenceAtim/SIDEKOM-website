@@ -1,8 +1,8 @@
 // Article page: /article.html?slug=<slug> shows one blog post in the visitor's language.
 
-import { getLanguage, translate } from "./translator.js?v=82b9f160";
-import { findPost, localize } from "./blog-data.js?v=82b9f160";
-import { el, postMeta, textLanguage } from "./blog.js?v=82b9f160";
+import { getLanguage, translate } from "./translator.js?v=4da7e599";
+import { findPost, localize } from "./blog-data.js?v=4da7e599";
+import { el, postMeta, textLanguage } from "./blog.js?v=4da7e599";
 
 function setMeta(selector, value) {
   const tag = document.querySelector(selector);

@@ -33,6 +33,10 @@
     },
     "notFound": {
       "title": "Page not found | SIDEKOM"
+    },
+    "borrow": {
+      "title": "Borrow My Eyes — on-the-ground checks in Douala and Cameroon | SIDEKOM",
+      "description": "Borrow My Eyes by SIDEKOM: independent checks of goods, land, building work, family visits and errands in Douala and Cameroon, with a photo and video report."
     }
   },
   "a11y": {
@@ -150,7 +154,8 @@
         "Family check-ins — an in-person visit, reassuring news and a photo or video if the family agrees",
         "Errands and shopping — market or shop purchases, with prices and receipts photographed",
         "Honest report — photos, video or a live video call, price agreed before every visit"
-      ]
+      ],
+      "more": "See the full Borrow My Eyes page"
     }
   },
   "method": {
@@ -406,5 +411,142 @@
     "title": "Page not found",
     "text": "The page you are looking for does not exist or has been moved.",
     "button": "Back to home"
+  },
+  "borrowPage": {
+    "eyebrow": "SIDEKOM service · Douala, Cameroon",
+    "title": "Borrow My Eyes — our eyes on the ground, for you",
+    "lead": "You cannot always be there. SIDEKOM sends an independent person to check, photograph and report back exactly what they saw — nothing added, nothing hidden.",
+    "points": [
+      "Independent person",
+      "Photo and video proof",
+      "Live video call during the visit"
+    ],
+    "primaryCta": "Request a check on WhatsApp",
+    "secondaryCta": "See how it works",
+    "checksEyebrow": "What we can check",
+    "checksTitle": "Four checks, explained clearly",
+    "checksText": "Every visit is prepared with you: what to look at, what to photograph, and what you will receive in the report.",
+    "cargo": {
+      "title": "Goods and deliveries",
+      "text": "You bought goods and a cargo agent in Douala says they have arrived. We go in person before you release the balance.",
+      "list": [
+        "The goods are physically there — not just “on the way”",
+        "Quantity counted against your list and documents",
+        "Condition checked: damage, water, opened cartons",
+        "Seals, labels and markings photographed up close"
+      ],
+      "note": "You then decide with real facts, before paying more."
+    },
+    "property": {
+      "title": "Land and building work",
+      "text": "You are paying for a house you cannot see, or buying land you have never stood on. We go to the plot or site and show you what is really there.",
+      "list": [
+        "The plot exists where they say it is, confirmed in person",
+        "Building stage checked against what you were told and billed for",
+        "Materials on site photographed: blocks, cement, roofing",
+        "Full walk-around video, not one chosen angle"
+      ],
+      "note": "Builders send their best angle. We send every angle."
+    },
+    "family": {
+      "title": "Family check-ins",
+      "text": "A loved one is not answering the phone and you are far away. We go to the home, check they are well, and report back the same day.",
+      "list": [
+        "A real visit to the home, in person",
+        "How they are, in plain words: health, mood, the home",
+        "A photo or short video together, if the family agrees",
+        "Any message passed to you word for word"
+      ],
+      "note": "Handled respectfully, explaining that we come on your behalf."
+    },
+    "errands": {
+      "title": "Errands and shopping",
+      "text": "You need something bought, picked up or delivered, but you are at work or abroad. Send the list: we buy it, show the receipts, and deliver it to the right place.",
+      "list": [
+        "Your list bought at the market or shop you choose",
+        "Prices and receipts photographed for every item",
+        "Goods shown by photo before payment where possible",
+        "Delivered to your home, office or family member"
+      ],
+      "note": "Every shopping expense is backed by a receipt or photo."
+    },
+    "howEyebrow": "How it works",
+    "howTitle": "Three steps, and you see it yourself",
+    "step1": {
+      "title": "Tell us what to check",
+      "text": "Message us what it is, where it is, and what worries you. We agree the visit and the price with you before we go."
+    },
+    "step2": {
+      "title": "We go, look and record",
+      "text": "A SIDEKOM person goes in person, photographs and films. You can also join by video call while they are there."
+    },
+    "step3": {
+      "title": "You get the honest report",
+      "text": "A clear report of exactly what we saw — the good and the bad — with the photos and video from the visit."
+    },
+    "priceTitle": "The price is agreed before every visit.",
+    "priceText": "No price list and no surprises: you confirm the price on WhatsApp before we go, and you never pay for a visit you did not agree to.",
+    "reportEyebrow": "What you receive",
+    "reportTitle": "Proof, not just promises",
+    "reportText": "Anyone can say “everything is fine” on the phone. We send you the evidence. The example below shows the report format — it is not a real visit.",
+    "reportCardTitle": "Borrow My Eyes — visit report",
+    "reportCardMeta": "Cargo verification · Douala · Example format",
+    "reportBadge": "Example",
+    "reportList": [
+      "Goods found at the cargo agent's warehouse, as declared",
+      "Cartons counted one by one against the list",
+      "Two cartons water-damaged, photographed close-up",
+      "Live video call held from the warehouse"
+    ],
+    "reportFoot": "Reported exactly as seen — photos, video and written report.",
+    "whoEyebrow": "Who it is for",
+    "whoTitle": "Built for people far from what matters to them",
+    "diaspora": {
+      "title": "The diaspora",
+      "text": "You are abroad building a house, buying land, or sending goods home. You need eyes that answer to you, and only you."
+    },
+    "importers": {
+      "title": "Importers and traders",
+      "text": "Your goods land in Douala while you are somewhere else. We confirm arrival, quantity and condition before money moves."
+    },
+    "busy": {
+      "title": "Busy people in Cameroon",
+      "text": "You are at work and cannot get away to view a place, pick up a parcel, or buy something across town. We go, you keep your day."
+    },
+    "families": {
+      "title": "Families far apart",
+      "text": "A parent is not answering and you are thousands of kilometres away. We go to the home, check they are well, and you hear it the same day."
+    },
+    "faqEyebrow": "Frequent questions",
+    "faqTitle": "Before you borrow our eyes",
+    "q1": {
+      "question": "Where do you cover?",
+      "answer": "Douala is our base and where we move fastest. For checks elsewhere in Cameroon, message us — we will tell you honestly whether we can cover it and how long it would take."
+    },
+    "q2": {
+      "question": "How much does it cost?",
+      "answer": "It depends on where we are going, how long it takes, and whether you want a live video call. The price is agreed before every visit: tell us what you need checked and we confirm it before we go."
+    },
+    "q3": {
+      "question": "How do I pay from abroad?",
+      "answer": "The payment method is confirmed on WhatsApp before the visit. You pay before the visit and receive a receipt — nothing goes ahead until the price and payment are agreed with you first."
+    },
+    "q4": {
+      "question": "Can I watch live while you check?",
+      "answer": "Yes. Our person can hold a video call with you from the site, warehouse or home, so you see what they see and can ask questions on the spot. You also still get the written report and recordings afterwards."
+    },
+    "q5": {
+      "question": "Why not just ask family to check?",
+      "answer": "Family may soften bad news, be too busy, or be part of the project you are checking. We are independent: we do not know the builder, the seller or the cargo agent, and our report goes only to you."
+    },
+    "q6": {
+      "question": "What do I receive after the visit?",
+      "answer": "A written report of exactly what we saw, with dated photos and video from the visit. If we find a problem — damaged goods, work not done, a house different from the photos you were sent — it goes in the report, with close-up evidence."
+    },
+    "ctaTitle": "Need eyes in Douala?",
+    "ctaText": "Send us the address and what you want to see on WhatsApp. We will go and look — and you will see it through our eyes.",
+    "ctaWhatsapp": "Write on WhatsApp",
+    "ctaEmail": "Send an email",
+    "ctaNote": "Borrow My Eyes is a SIDEKOM service in Douala, Cameroon. The price is agreed before every visit."
   }
 }
