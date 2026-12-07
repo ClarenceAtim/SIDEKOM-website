@@ -4702,5 +4702,187 @@
         ]
       }
     }
+  },
+  {
+    "slug": "nettoyage-donnees-par-ou-commencer",
+    "date": "2026-12-07",
+    "category": "data",
+    "image": "",
+    "translations": {
+      "fr": {
+        "title": "Nettoyage de données : par où commencer",
+        "excerpt": "Doublons, noms différents, numéros incomplets : vos données contiennent des erreurs qui coûtent cher. Voici comment les nettoyer, sans outil compliqué.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Dans beaucoup de petites entreprises au Cameroun, les données vivent partout : un cahier de ventes, un fichier Excel, des messages WhatsApp, des factures papier. Les informations existent, mais quand on veut s'en servir — préparer une commande, relancer un client, vérifier un stock — on découvre le désordre : le même client écrit de trois façons différentes, des numéros de téléphone incomplets, des produits nommés différemment selon la personne qui a saisi la ligne. Le nettoyage de données, c'est remettre de l'ordre dans ces informations avant de les utiliser. Ce n'est pas réservé aux grandes entreprises : c'est une étape simple qui évite erreurs, temps perdu et mauvaises décisions."
+          },
+          {
+            "type": "heading",
+            "text": "Pourquoi des données sales coûtent cher"
+          },
+          {
+            "type": "paragraph",
+            "text": "Des données désordonnées ne sont pas seulement laides : elles coûtent de l'argent. Un client enregistré deux fois reçoit deux fois le même message et se demande si vous êtes sérieux. Un stock mal saisi fait commander un produit déjà en réserve, ou rater une rupture. Une liste de contacts avec des numéros faux gaspille vos campagnes WhatsApp. Et quand vos chiffres sont faux, vos décisions le sont aussi : vous croyez qu'un produit ne se vend pas alors qu'il est simplement écrit sous trois noms différents, ou vous pensez avoir cent clients alors que vous en avez soixante-dix. Pour une petite entreprise, chaque erreur coûte du temps, des ventes ou la confiance d'un client. Nettoyer ses données, c'est donc d'abord protéger son argent et sa réputation, pas cocher une tâche informatique."
+          },
+          {
+            "type": "heading",
+            "text": "Commencez par un seul fichier"
+          },
+          {
+            "type": "paragraph",
+            "text": "La première erreur est de vouloir tout nettoyer d'un coup : clients, ventes, stock, fournisseurs. Le chantier devient énorme et personne ne le finit. Choisissez plutôt le fichier qui vous sert le plus : le plus souvent, la liste des clients ou le relevé des ventes. Ce fichier devient votre fichier maître : un seul endroit où l'information est vraie, au lieu de cinq versions qui se contredisent. Travaillez sur une copie, original intact, et concentrez-vous sur ce seul fichier. Quand il est propre et utile, vous passerez au suivant avec une méthode qui marche déjà, au lieu de recommencer à zéro."
+          },
+          {
+            "type": "heading",
+            "text": "Les cinq nettoyages à faire en premier"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans ce fichier, cinq corrections couvrent la plupart des problèmes. Faites-les dans cet ordre :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Supprimer les doublons : un client, une seule ligne. Repérez les noms presque identiques et gardez la fiche la plus complète.",
+              "Unifier les noms : choisissez une seule écriture pour chaque produit et chaque client, par exemple « Riz 25 kg » partout, et appliquez-la partout.",
+              "Corriger les formats : dates dans le même format, numéros de téléphone complets avec l'indicatif, montants en chiffres et sans texte mélangé.",
+              "Compléter ou marquer les vides : un champ essentiel manquant vaut mieux marqué « inconnu » que laissé vide et deviné plus tard.",
+              "Retirer ce qui ne sert plus : numéros qui ne répondent plus depuis longtemps, produits arrêtés. Gardez une copie avant de supprimer."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Une méthode simple en quatre étapes"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nettoyer sans méthode crée de nouvelles erreurs. Voici une façon simple de procéder. D'abord, sauvegardez l'original : travaillez toujours sur une copie, pour pouvoir revenir en arrière. Ensuite, triez et repérez : triez par nom, par date ou par téléphone, et les anomalies sautent aux yeux — les doublons se retrouvent côte à côte, les formats bizarres se remarquent. Puis corrigez par petits lots : une centaine de lignes à la fois, vérifiées après chaque lot. Enfin, notez vos règles : noms en majuscules ou non, téléphones au format international, dates jour-mois-année. Ces quelques lignes écrites dans un coin du fichier évitent que le désordre revienne dès la prochaine saisie."
+          },
+          {
+            "type": "heading",
+            "text": "Les erreurs à éviter"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trois erreurs reviennent souvent. La première : nettoyer sans sauvegarde, puis découvrir trop tard qu'une suppression était une erreur. La deuxième : vouloir tout corriger parfaitement le premier jour — un fichier à 90 % propre et utilisé vaut mieux qu'un fichier parfait jamais terminé. La troisième : laisser plusieurs personnes modifier le fichier sans règle commune, ce qui recrée le désordre en quelques semaines. Un dernier piège : confondre nettoyer et effacer. Nettoyer, c'est corriger et organiser ; l'historique des ventes ou des anciens contacts peut encore servir. Supprimez seulement ce qui est vraiment inutile, et gardez une copie de sauvegarde."
+          },
+          {
+            "type": "heading",
+            "text": "Après le nettoyage, garder les données propres"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un fichier propre ne reste propre que si la saisie change. Désignez une personne responsable du fichier maître et une seule façon de saisir chaque information : un modèle simple suffit — nom, téléphone, produit, date, montant — toujours dans le même ordre. Ajoutez un contrôle rapide une fois par mois : dix minutes pour chercher les nouveaux doublons. Et quand vous serez prêt à aller plus loin, un tableau de bord simple pourra suivre vos ventes à partir de ces données propres — mais le tableau ne sert à rien si la base est désordonnée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le nettoyage de données n'est pas un luxe technique : c'est le travail de base qui rend vos chiffres fiables et vos décisions solides. Commencez par un fichier, corrigez les cinq problèmes les plus courants, et vos données deviendront un outil au lieu d'un fouillis."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Vos fichiers de ventes ou de clients sont désordonnés et vous ne savez pas par où commencer ? Parlez-nous de vos fichiers via "
+              },
+              {
+                "text": "notre page de contact",
+                "href": "/contact.html"
+              },
+              {
+                "text": " et nous vous aiderons à définir un premier nettoyage simple."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "title": "Data Cleaning for Small Business: Where to Start",
+        "excerpt": "Duplicates, different spellings, missing numbers: messy data costs your business sales. Here is how to clean it up, one file at a time, with no fancy tool.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "In many small businesses in Cameroon, data lives everywhere: a sales notebook, an Excel file, WhatsApp messages, paper invoices. The information exists, but when you want to use it — prepare an order, follow up with a customer, check a stock level — you find the mess: the same customer written three different ways, incomplete phone numbers, products named differently depending on who typed the line. Data cleaning is putting that information in order before you use it. It is not a technical job reserved for big companies: it is a simple step that prevents errors, wasted time and bad decisions."
+          },
+          {
+            "type": "heading",
+            "text": "Why messy data costs you money"
+          },
+          {
+            "type": "paragraph",
+            "text": "Messy data is not just ugly: it costs money. A customer recorded twice receives the same message twice and wonders whether you are serious. A badly recorded stock level makes you order a product you already have, or miss a stockout. A contact list with wrong numbers wastes your WhatsApp campaigns. And when your numbers are wrong, your decisions are wrong too: you think a product does not sell when it is simply written under three different names, or you think you have a hundred customers when you have seventy. For a small business, each mistake like this costs time, sales or a customer's trust. Cleaning your data is first of all about protecting your money and your reputation, not ticking off an IT task."
+          },
+          {
+            "type": "heading",
+            "text": "Start with a single file"
+          },
+          {
+            "type": "paragraph",
+            "text": "The first mistake is trying to clean everything at once: customers, sales, stock, suppliers. The job becomes huge and nobody finishes it. Instead, choose the file you use most: usually the customer list or the sales record. That file becomes your master file — one place where the information is true, instead of five versions that contradict each other. Copy it into a working folder, keep the original untouched, and focus on that one file. Once it is clean and useful, you will move to the next one with a method that already works, instead of starting from zero."
+          },
+          {
+            "type": "heading",
+            "text": "The five clean-ups to do first"
+          },
+          {
+            "type": "paragraph",
+            "text": "In that file, five fixes cover most of the problems. Do them in this order:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Remove duplicates: one customer, one row. Find names that are almost identical and keep the most complete record.",
+              "Unify names: choose one spelling for each product and each customer — for example “Rice 25 kg” everywhere — and apply it consistently.",
+              "Fix the formats: dates in the same format, phone numbers complete with the country code, amounts as numbers with no text mixed in.",
+              "Fill in or mark the gaps: an essential field that is missing is better marked “unknown” than left blank and guessed at later.",
+              "Remove what is no longer useful: numbers that have not answered for a long time, discontinued products. Keep a copy before deleting."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "A simple method in four steps"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cleaning without a method creates new errors. Here is a simple way to do it. First, back up the original: always work on a copy, so you can go back. Then, sort and spot: sort by name, date or phone number, and the problems jump out — duplicates end up side by side, strange formats become visible. Next, fix in small batches: a hundred rows at a time, checking after each batch, rather than a thousand rows in one go with no control. Finally, write down your rules: names in capitals or not, phones in international format, dates as day-month-year. Those few lines, written in a corner of the file, stop the mess from coming back at the next entry."
+          },
+          {
+            "type": "heading",
+            "text": "Mistakes to avoid"
+          },
+          {
+            "type": "paragraph",
+            "text": "Three mistakes come up again and again. The first: cleaning without a backup, then discovering too late that a deletion was a mistake. The second: trying to fix everything perfectly on day one — a file that is 90% clean and actually used beats a perfect file that is never finished. The third: letting several people edit the file with no shared rule, which recreates the mess within weeks. One last trap: confusing cleaning with deleting. Cleaning means correcting and organising; sales history or old contacts can still be useful, for example to find a customer you lost touch with. Delete only what is truly useless, and keep a backup copy."
+          },
+          {
+            "type": "heading",
+            "text": "After cleaning, keep the data clean"
+          },
+          {
+            "type": "paragraph",
+            "text": "A clean file only stays clean if data entry changes. Name one person responsible for the master file and one way of entering each piece of information: a simple template is enough — name, phone, product, date, amount — always in the same order. Add a quick check once a month: ten minutes to look for new duplicates and odd formats. That small routine costs less than a day of emergency cleaning. And when you are ready to go further, a simple dashboard can track your sales from this clean data — but the dashboard is useless if the base is messy."
+          },
+          {
+            "type": "paragraph",
+            "text": "Data cleaning is not a technical luxury. It is the basic work that makes your numbers reliable, your campaigns effective and your decisions sound. Start with one file, fix the five most common problems, and your data will become a tool instead of a mess."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Your sales or customer files are messy and you don't know where to start? Tell us about your files via "
+              },
+              {
+                "text": "our contact page",
+                "href": "/contact.html"
+              },
+              {
+                "text": " and we will help you define a first simple clean-up."
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
