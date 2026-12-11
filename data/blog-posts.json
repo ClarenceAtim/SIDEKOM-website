@@ -5068,5 +5068,187 @@
         ]
       }
     }
+  },
+  {
+    "slug": "vos-donnees-de-vente-quoi-stocker",
+    "date": "2026-12-11",
+    "category": "data",
+    "image": "",
+    "translations": {
+      "fr": {
+        "title": "Vos ventes vous disent quoi stocker : lisez-les",
+        "excerpt": "Ruptures d'un côté, produits qui dorment de l'autre : vos ventes passées savent déjà quoi stocker. Voici comment les lire pour décider juste.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Dans beaucoup de boutiques à Douala et ailleurs au Cameroun, le stock se décide à l'instinct : on recommande ce qui « part bien », on garde ce qui traîne « au cas où », et on découvre la rupture le jour où un client demande justement le produit absent. Pourtant, l'information qui permettrait de décider mieux existe déjà. Elle est dans vos ventes passées : vos cahiers, vos reçus, vos messages WhatsApp, votre fichier Excel si vous en tenez un."
+          },
+          {
+            "type": "heading",
+            "text": "Ce que vos ventes racontent déjà"
+          },
+          {
+            "type": "paragraph",
+            "text": "Chaque vente répond à trois questions simples : quoi, combien, et quand. Mis bout à bout sur quelques semaines, ces trois éléments dessinent une image très concrète de votre activité. Quels produits reviennent sans cesse dans les commandes ? Lesquels ne sortent qu'une fois par mois ? À quels moments les demandes augmentent-elles ? Vous n'avez pas besoin d'un logiciel compliqué pour commencer à lire cette histoire : un tableau propre, tenu régulièrement, suffit largement au départ."
+          },
+          {
+            "type": "heading",
+            "text": "Repérez ce qui tourne vite, et ce qui dort"
+          },
+          {
+            "type": "paragraph",
+            "text": "Classez vos produits selon la vitesse à laquelle ils se vendent. D'un côté, les articles qui partent chaque semaine : ce sont eux qui font tourner votre chiffre d'affaires, et une rupture sur l'un d'eux coûte directement des ventes. De l'autre, les articles qui dorment des mois sur l'étagère : chaque franc immobilisé dedans est un franc qui ne peut pas financer ce que vos clients demandent vraiment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce tri réserve souvent des surprises. Le produit que vous pensiez être votre best-seller vend peut-être moins que celui, discret, qui sort en petites quantités mais tous les jours. Et certains articles « au cas où » n'ont tout simplement pas trouvé un acheteur depuis la saison dernière. Les données ne jugent pas : elles montrent où votre argent travaille, et où il attend."
+          },
+          {
+            "type": "heading",
+            "text": "Tenez compte des saisons et des rythmes"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les ventes ne sont pas régulières, et c'est normal. La rentrée scolaire, les fêtes de fin d'année, les périodes de pluie ou les fins de mois changent ce que les clients cherchent et le budget qu'ils y consacrent. Si vous regardez vos ventes mois par mois, ces rythmes deviennent visibles, et vous pouvez préparer votre stock avant le pic plutôt que de courir après."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le même raisonnement vaut à l'échelle de la semaine. Certains commerces vendent davantage le week-end, d'autres les jours de marché ou de paie. Savoir quels jours concentrent la demande aide à décider quand recevoir vos livraisons et quelle quantité garder sous la main, au lieu de découvrir le samedi matin que le produit phare est terminé depuis jeudi."
+          },
+          {
+            "type": "heading",
+            "text": "Éviter les ruptures sans bloquer votre trésorerie"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'objectif n'est pas de stocker plus, mais de stocker juste. Trop peu, et vous perdez des ventes et des clients qui iront voir ailleurs. Trop, et votre trésorerie dort dans des cartons. Le bon niveau se calcule à partir de vos ventes réelles : combien d'unités partent par semaine, combien de temps votre fournisseur met à livrer, et quelle marge de sécurité vous voulez garder pour les bonnes semaines."
+          },
+          {
+            "type": "paragraph",
+            "text": "Un repère simple pour commencer : pour chaque produit important, notez le seuil en dessous duquel il faut recommander. Quand le stock passe sous ce seuil, vous passez commande, sans attendre la rupture ni vous fier à votre mémoire. Ce seuil, ajusté au fil des mois avec vos chiffres réels, vaut mieux que n'importe quelle estimation faite au feeling."
+          },
+          {
+            "type": "heading",
+            "text": "Par où commencer cette semaine"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Rassemblez vos ventes des deux ou trois derniers mois, même si elles sont éparpillées entre cahier, reçus et téléphone.",
+              "Listez vos produits et comptez combien d'unités de chacun ont été vendues sur la période.",
+              "Marquez les produits qui n'ont pas bougé : décidez de les solder, de les mettre en avant, ou d'arrêter de les recommander.",
+              "Pour vos cinq produits les plus vendus, fixez un seuil de recommande simple et notez-le là où vous gérez votre stock.",
+              "Refaites le point chaque mois : les habitudes des clients changent, et votre stock doit suivre."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Rien de tout cela n'exige un gros budget ni des compétences techniques avancées. Ce qui compte, c'est la régularité : des ventes notées proprement, un tri honnête, et des décisions prises sur des chiffres plutôt que sur des impressions. C'est aussi là que l'analyse de données prend tout son sens pour une petite entreprise : transformer ce que vous savez déjà, sans le formuler, en décisions qui protègent votre trésorerie."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Vous voulez mettre de l'ordre dans vos chiffres de vente et décider de votre stock sur des bases claires ? Parlez-nous de votre activité via "
+              },
+              {
+                "text": "notre page de contact",
+                "href": "/contact.html"
+              },
+              {
+                "text": " et nous regarderons ensemble par où commencer."
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "title": "Your Sales Data Tells You What to Stock",
+        "excerpt": "Stock-outs on one side, products sleeping on shelves on the other: your past sales already know what to stock. Here is how to read them.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "In many shops in Douala and across Cameroon, stock decisions are made on instinct: you reorder what \"sells well\", you keep what sits around \"just in case\", and you discover the stock-out on the day a customer asks for exactly the item that is missing. Yet the information that would let you decide better already exists. It is in your past sales: your notebooks, your receipts, your WhatsApp messages, your spreadsheet if you keep one."
+          },
+          {
+            "type": "heading",
+            "text": "What your sales already tell you"
+          },
+          {
+            "type": "paragraph",
+            "text": "Every sale answers three simple questions: what, how many, and when. Put together over a few weeks, those three elements draw a very concrete picture of your business. Which products keep coming back in orders? Which ones only move once a month? When does demand rise? You do not need complicated software to start reading that story: a clean table, updated regularly, is more than enough to begin."
+          },
+          {
+            "type": "heading",
+            "text": "Spot what moves fast, and what sleeps"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sort your products by how quickly they sell. On one side, the items that move every week: they are what keeps your revenue turning, and running out of one of them costs you sales directly. On the other, the items that sleep for months on the shelf: every franc tied up in them is a franc that cannot fund what your customers actually ask for."
+          },
+          {
+            "type": "paragraph",
+            "text": "This sorting often holds surprises. The product you thought was your best seller may sell less than the quiet one that goes out in small quantities but every single day. And some \"just in case\" items simply have not found a buyer since last season. Data does not judge: it shows where your money is working, and where it is waiting."
+          },
+          {
+            "type": "heading",
+            "text": "Account for seasons and rhythms"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sales are not steady, and that is normal. The back-to-school period, the end-of-year holidays, the rainy season or month-end change what customers look for and the budget they put into it. If you look at your sales month by month, those rhythms become visible, and you can prepare your stock before the peak instead of chasing after it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The same reasoning applies at the scale of the week. Some businesses sell more on weekends, others on market days or paydays. Knowing which days concentrate demand helps you decide when to receive deliveries and how much to keep on hand, instead of finding out on Saturday morning that your flagship product ran out on Thursday."
+          },
+          {
+            "type": "heading",
+            "text": "Avoid stock-outs without freezing your cash"
+          },
+          {
+            "type": "paragraph",
+            "text": "The goal is not to stock more, but to stock right. Too little, and you lose sales and customers who will go elsewhere. Too much, and your cash sleeps in boxes. The right level is calculated from your real sales: how many units move per week, how long your supplier takes to deliver, and what safety margin you want to keep for good weeks."
+          },
+          {
+            "type": "paragraph",
+            "text": "A simple starting point: for each important product, note the threshold below which you need to reorder. When stock drops below that threshold, you place the order, without waiting for the stock-out or relying on memory. That threshold, adjusted over the months with your real numbers, beats any estimate made by feel."
+          },
+          {
+            "type": "heading",
+            "text": "Where to start this week"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Gather your sales from the last two or three months, even if they are scattered across a notebook, receipts and your phone.",
+              "List your products and count how many units of each were sold over the period.",
+              "Mark the products that have not moved: decide to discount them, promote them, or stop reordering them.",
+              "For your five best-selling products, set a simple reorder threshold and note it where you manage your stock.",
+              "Review it every month: customer habits change, and your stock should follow."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "None of this requires a big budget or advanced technical skills. What matters is consistency: sales recorded cleanly, an honest sort, and decisions made on numbers rather than impressions. That is also where data analysis makes the most sense for a small business: turning what you already know, without putting it into words, into decisions that protect your cash flow."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Want to bring order to your sales figures and decide your stock on clear grounds? Tell us about your business via "
+              },
+              {
+                "text": "our contact page",
+                "href": "/contact.html"
+              },
+              {
+                "text": " and we will look together at where to start."
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
