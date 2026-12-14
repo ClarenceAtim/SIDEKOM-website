@@ -14,12 +14,14 @@ export const settings = {
   storageKey: "sidekom-language",
 
   // Contact form.
-  // Submissions POST as JSON to the Vercel serverless function in /api/contact.js,
-  // which emails them to CONTACT_TO_EMAIL via Resend (free tier).
-  // Needs RESEND_API_KEY set in Vercel env vars — see .env.example.
-  // Free alternative: create a form on https://formspree.io and paste its URL, e.g. "https://formspree.io/f/abcdwxyz"
+  // While the site is hosted on GitHub Pages (personal Vercel team paused,
+  // 2026-12-14), submissions POST to FormSubmit's free ajax endpoint, which
+  // emails them to contact@sidekom.com. FormSubmit needs a one-time
+  // "Activate Form" tap in that inbox before messages are delivered.
+  // On Vercel this was "/api/contact" (serverless function in /api/contact.js,
+  // Resend via RESEND_API_KEY) — switch back to that when Vercel returns.
   // While this stays empty, the form opens the visitor's email app instead (see `email` below).
-  formEndpoint: "/api/contact",
+  formEndpoint: "https://formsubmit.co/ajax/contact@sidekom.com",
 
   // Contact details. Anything left empty is simply hidden on the site.
   email: "Contact@sidekom.com",      // shown in footer + contact page; receives form submissions

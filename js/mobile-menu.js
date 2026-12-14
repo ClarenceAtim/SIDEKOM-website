@@ -1,6 +1,6 @@
 // Hamburger menu for small screens.
 
-import { translate } from "./translator.js?v=4da7e599";
+import { translate } from "./translator.js?v=9176bcb7";
 
 export function setupMobileMenu() {
   const toggle = document.querySelector("[data-menu-toggle]");
