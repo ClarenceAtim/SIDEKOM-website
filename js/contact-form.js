@@ -1,7 +1,7 @@
 // Contact form: validation, sending, and pre-selection from ?pack= and ?need= in the link.
 
 import { settings } from "./settings.js";
-import { getLanguage, translate } from "./translator.js?v=4da7e599";
+import { getLanguage, translate } from "./translator.js?v=9176bcb7";
 
 export function setupContactForm() {
   const form = document.querySelector("[data-contact-form]");
@@ -63,13 +63,28 @@ export function setupContactForm() {
     button.disabled = true;
     say("form.sending");
     try {
-      const asJson = endpoint.startsWith("/");
+      // FormSubmit's ajax endpoint takes JSON like /api/contact does, plus its
+      // own _captcha/_template switches; other external endpoints (Formspree)
+      // take the raw form data.
+      const isFormSubmit = endpoint.includes("formsubmit.co/ajax/");
+      const asJson = endpoint.startsWith("/") || isFormSubmit;
+      const payload = isFormSubmit
+        ? { ...data, _gotcha: undefined, _honey: data._gotcha, _captcha: "false", _template: "table" }
+        : data;
       const response = await fetch(endpoint, {
         method: "POST",
-        headers: asJson ? { "Content-Type": "application/json" } : { Accept: "application/json" },
-        body: asJson ? JSON.stringify(data) : new FormData(form),
+        headers: asJson
+          ? { "Content-Type": "application/json", Accept: "application/json" }
+          : { Accept: "application/json" },
+        body: asJson ? JSON.stringify(payload) : new FormData(form),
       });
       if (!response.ok) throw new Error(`Form error ${response.status}`);
+      if (isFormSubmit) {
+        const result = await response.json().catch(() => ({}));
+        if (result.success !== true && result.success !== "true") {
+          throw new Error("FormSubmit did not accept the message");
+        }
+      }
       form.reset();
       say("form.success", "success");
     } catch (error) {
