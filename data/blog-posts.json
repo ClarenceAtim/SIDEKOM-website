@@ -5674,5 +5674,211 @@
         ]
       }
     }
+  },
+  {
+    "slug": "how-to-turn-sales-data-into-decisions",
+    "date": "2026-12-16",
+    "category": "data",
+    "image": "",
+    "translations": {
+      "en": {
+        "title": "How to Turn Sales Data Into Better Decisions",
+        "excerpt": "Your invoices and orders already hold the answers. Here is how small businesses turn sales data into stock, staffing and pricing decisions.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Most small businesses already collect more sales data than they use. Invoices, point-of-sale records, order messages, spreadsheets and payment confirmations all leave a trail. The problem is rarely a lack of information. It is that the information sits in different places, in different formats, and nobody turns it into a short list of decisions."
+          },
+          {
+            "type": "paragraph",
+            "text": "You do not need expensive software or a data team to change that. You need a few clean numbers, reviewed on a regular rhythm, and the discipline to act on what they show. Here is a practical way to get there."
+          },
+          {
+            "type": "heading",
+            "text": "Start with the questions, not the tools"
+          },
+          {
+            "type": "paragraph",
+            "text": "Before opening a spreadsheet, write down the decisions you actually face. Which products should you reorder, and which should you stop stocking? Which days or hours need more staff? Which customers buy again, and which only bought once? Where do discounts help, and where do they simply cut your margin?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Each question points to a small set of numbers. Stock decisions need units sold, margin and how fast items move. Staffing decisions need sales by day and hour. Retention decisions need repeat purchases over time. If a number does not help answer a real question, leave it out for now. A short report you read every week beats a large dashboard nobody opens."
+          },
+          {
+            "type": "heading",
+            "text": "Clean the basics first"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sales data only helps when it is consistent. The same product written three different ways will look like three weak sellers instead of one strong one. Dates recorded in mixed formats will break any monthly comparison. Missing costs will make revenue look healthy while profit quietly disappears."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pick one name and one code for each product, use one date format, and record cost alongside price so margin is visible. Decide what counts as a sale — paid orders only, or orders placed? — and apply that rule every time. These small conventions matter more than any chart. Clean, boring data is what makes the interesting answers trustworthy."
+          },
+          {
+            "type": "heading",
+            "text": "Look at patterns, not single days"
+          },
+          {
+            "type": "paragraph",
+            "text": "One busy Saturday or one slow Tuesday proves very little. Weather, holidays, payday cycles and one large order can all distort a single day. Compare like with like instead: this month against last month, this quarter against the same quarter, weekdays against weekdays."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Best and worst sellers by units and by margin, not revenue alone",
+              "Sales by day of week and by hour, to plan staffing and opening hours",
+              "Repeat customers versus one-time buyers, and how often people return",
+              "Average order value, and whether it rises or falls with promotions",
+              "Slow-moving stock, so cash is not trapped on shelves"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Reviewed together, these patterns answer most everyday questions. A product with high revenue but thin margin and slow turnover may deserve less shelf space than a quieter item that sells steadily and profitably. Data helps you see that trade-off instead of guessing."
+          },
+          {
+            "type": "heading",
+            "text": "Turn each finding into one action"
+          },
+          {
+            "type": "paragraph",
+            "text": "A report that ends with observations changes nothing. End each review with a short action list: reorder this, promote that, stop discounting the other, schedule an extra person on Friday evenings. Give each action an owner and a date, then check at the next review whether it happened and what changed."
+          },
+          {
+            "type": "paragraph",
+            "text": "Keep the changes small and measurable. If you change prices, staffing and promotions all at once, you will not know which one moved the numbers. One or two changes at a time, measured over a few weeks, teach you what actually works in your business rather than what worked in someone else's case study."
+          },
+          {
+            "type": "heading",
+            "text": "Build a simple weekly rhythm"
+          },
+          {
+            "type": "paragraph",
+            "text": "Set aside thirty minutes once a week. Update the numbers, compare them with the previous period, note anything unusual, and write down the actions. Once a month, take a slightly longer look at margins, stock and repeat customers. That rhythm is enough for most small businesses to spot problems early — a fading bestseller, rising discount costs, stock piling up — while they are still cheap to fix."
+          },
+          {
+            "type": "paragraph",
+            "text": "Over time, this habit compounds. Decisions that used to rely on memory and gut feeling start to rest on evidence from your own customers. You reorder with more confidence, spend marketing money where buyers actually come from, and stop paying to stock products nobody wants."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Want help cleaning up your sales data and building a simple report you will actually use? Tell us about your business via "
+              },
+              {
+                "text": "our contact page",
+                "href": "/contact.html"
+              },
+              {
+                "text": " and we will look together at where to start."
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "title": "Transformer vos données de vente en décisions",
+        "excerpt": "Vos factures et commandes contiennent déjà les réponses. Voici comment transformer vos données de vente en décisions de stock, d'équipe et de prix.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La plupart des petites entreprises collectent déjà plus de données de vente qu'elles n'en utilisent. Factures, enregistrements de caisse, messages de commande, tableurs et confirmations de paiement laissent tous une trace. Le problème est rarement le manque d'information. C'est que l'information se trouve à plusieurs endroits, sous des formats différents, et que personne ne la transforme en une courte liste de décisions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vous n'avez pas besoin d'un logiciel coûteux ni d'une équipe de data pour changer cela. Il vous faut quelques chiffres propres, examinés régulièrement, et la discipline d'agir selon ce qu'ils montrent. Voici une méthode pratique pour y arriver."
+          },
+          {
+            "type": "heading",
+            "text": "Commencez par les questions, pas par les outils"
+          },
+          {
+            "type": "paragraph",
+            "text": "Avant d'ouvrir un tableur, écrivez les décisions auxquelles vous faites réellement face. Quels produits faut-il recommander, et lesquels faut-il arrêter de stocker ? Quels jours ou quelles heures demandent plus de personnel ? Quels clients reviennent, et lesquels n'ont acheté qu'une fois ? Où les remises aident-elles, et où réduisent-elles simplement votre marge ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Chaque question renvoie à un petit ensemble de chiffres. Les décisions de stock demandent les unités vendues, la marge et la vitesse de rotation. Les décisions de personnel demandent les ventes par jour et par heure. Les décisions de fidélisation demandent les achats répétés dans le temps. Si un chiffre n'aide pas à répondre à une vraie question, laissez-le de côté pour l'instant. Un rapport court que vous lisez chaque semaine vaut mieux qu'un grand tableau de bord que personne n'ouvre."
+          },
+          {
+            "type": "heading",
+            "text": "Nettoyez d'abord les bases"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les données de vente n'aident que si elles sont cohérentes. Le même produit écrit de trois façons différentes ressemblera à trois produits faibles au lieu d'un seul produit fort. Des dates enregistrées dans des formats mélangés fausseront toute comparaison mensuelle. Des coûts manquants rendront le chiffre d'affaires rassurant pendant que le bénéfice disparaît en silence."
+          },
+          {
+            "type": "paragraph",
+            "text": "Choisissez un nom et un code pour chaque produit, utilisez un seul format de date, et enregistrez le coût à côté du prix pour que la marge soit visible. Décidez ce qui compte comme une vente — commandes payées seulement, ou commandes passées ? — et appliquez cette règle à chaque fois. Ces petites conventions comptent plus que n'importe quel graphique. Des données propres et ennuyeuses rendent les réponses intéressantes fiables."
+          },
+          {
+            "type": "heading",
+            "text": "Regardez les tendances, pas les jours isolés"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un samedi chargé ou un mardi calme ne prouve pas grand-chose. La météo, les jours fériés, les cycles de paie et une seule grosse commande peuvent fausser une journée. Comparez plutôt ce qui est comparable : ce mois-ci par rapport au mois dernier, ce trimestre par rapport au même trimestre, les jours de semaine entre eux."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Meilleures et pires ventes en unités et en marge, pas seulement en chiffre d'affaires",
+              "Ventes par jour de semaine et par heure, pour planifier le personnel et les horaires",
+              "Clients fidèles contre acheteurs uniques, et fréquence de retour",
+              "Panier moyen, et son évolution pendant les promotions",
+              "Stock qui tourne lentement, pour ne pas immobiliser la trésorerie sur les étagères"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Examinées ensemble, ces tendances répondent à la plupart des questions du quotidien. Un produit au chiffre d'affaires élevé mais à marge faible et rotation lente mérite peut-être moins de place qu'un article plus discret qui se vend régulièrement et avec profit. Les données vous aident à voir cet arbitrage au lieu de deviner."
+          },
+          {
+            "type": "heading",
+            "text": "Transformez chaque constat en une action"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un rapport qui se termine par des observations ne change rien. Terminez chaque revue par une courte liste d'actions : recommander ceci, promouvoir cela, arrêter les remises sur autre chose, prévoir une personne de plus le vendredi soir. Donnez à chaque action un responsable et une date, puis vérifiez à la revue suivante si elle a eu lieu et ce qui a changé."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gardez des changements petits et mesurables. Si vous modifiez les prix, le personnel et les promotions en même temps, vous ne saurez pas lequel a fait bouger les chiffres. Un ou deux changements à la fois, mesurés sur quelques semaines, vous apprennent ce qui fonctionne vraiment dans votre entreprise plutôt que dans l'étude de cas de quelqu'un d'autre."
+          },
+          {
+            "type": "heading",
+            "text": "Installez un rythme hebdomadaire simple"
+          },
+          {
+            "type": "paragraph",
+            "text": "Réservez trente minutes une fois par semaine. Mettez les chiffres à jour, comparez-les à la période précédente, notez ce qui semble inhabituel et écrivez les actions. Une fois par mois, regardez un peu plus longuement les marges, le stock et les clients fidèles. Ce rythme suffit à la plupart des petites entreprises pour repérer tôt les problèmes — un produit phare qui s'essouffle, des remises de plus en plus coûteuses, du stock qui s'accumule — pendant qu'ils sont encore peu coûteux à corriger."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avec le temps, cette habitude produit des effets cumulés. Les décisions qui reposaient sur la mémoire et l'intuition commencent à s'appuyer sur les preuves de vos propres clients. Vous recommandez avec plus de confiance, vous dépensez votre budget marketing là d'où viennent réellement les acheteurs, et vous arrêtez de payer pour stocker des produits que personne ne veut."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Vous voulez de l'aide pour nettoyer vos données de vente et construire un rapport simple que vous utiliserez vraiment ? Parlez-nous de votre activité via "
+              },
+              {
+                "text": "notre page de contact",
+                "href": "/contact.html"
+              },
+              {
+                "text": " et nous regarderons ensemble par où commencer."
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
