@@ -6066,5 +6066,207 @@
         ]
       }
     }
+  },
+  {
+    "slug": "how-to-choose-keywords-customers-actually-search",
+    "date": "2026-12-20",
+    "category": "seo",
+    "image": "",
+    "translations": {
+      "en": {
+        "title": "How to Choose Keywords Customers Actually Search",
+        "excerpt": "Stop guessing what to rank for. A practical way to find the exact words your customers type into Google, and which ones deserve a page first.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Most small businesses choose keywords the way they would describe themselves: the name of their trade, the technical term for their service, or the phrase that sounds impressive on a brochure. Customers rarely search that way. They type the problem they have, the product they want, and often the place where they want it. If your pages use your vocabulary instead of theirs, Google has little reason to show you, however good your work is."
+          },
+          {
+            "type": "paragraph",
+            "text": "The good news is that you do not need expensive tools to fix this. You need a short list of real phrases, sorted by how close each searcher is to buying, and one clear page for each phrase that matters. Here is a practical way to build that list."
+          },
+          {
+            "type": "heading",
+            "text": "Start with the words customers already use"
+          },
+          {
+            "type": "paragraph",
+            "text": "Your best keyword research is already sitting in your inbox and your chat history. Read your last twenty enquiries, reviews and messages and note the exact words people use. Do they ask for a “website for my shop” or a “web platform”? Do they say “someone to manage my Facebook page” rather than “community management”? Those everyday phrases are usually closer to real searches than industry jargon."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask your team, too. The person who answers the phone hears how customers describe their needs before anyone has polished the wording. Write those phrases down exactly as spoken, including the awkward ones. You can refine later; first, capture the raw language."
+          },
+          {
+            "type": "heading",
+            "text": "Let Google finish the sentence"
+          },
+          {
+            "type": "paragraph",
+            "text": "Open Google and start typing a phrase a customer might use, then stop and read the suggestions. Autocomplete is built from what large numbers of people actually search, so it is a free window into real demand. Try variations: your service on its own, your service plus your city, and your service plus words like “price”, “near me”, “best” or “how to”."
+          },
+          {
+            "type": "paragraph",
+            "text": "Scroll to the bottom of the results page as well. The “related searches” section shows neighbouring phrases people try when the first search does not satisfy them. Each of those is a possible page, a section on an existing page, or a blog post. Note them all before you judge them; a phrase that looks small can still bring ready-to-buy visitors."
+          },
+          {
+            "type": "heading",
+            "text": "Separate browsers from buyers"
+          },
+          {
+            "type": "paragraph",
+            "text": "Not every keyword deserves the same effort. Someone searching “what is SEO” is learning. Someone searching “SEO agency for small business” is comparing providers. Someone searching “SEO services Douala” or adding “price” is close to a decision. All three can be useful, but they need different pages and they pay off at different speeds."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Learning searches: answer with a helpful article that earns trust.",
+              "Comparing searches: answer with a clear service page that explains who it is for and what happens next.",
+              "Buying searches: answer with the exact offer, the area you serve, and an easy way to contact you."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If your budget and time are limited, start with the buying and comparing phrases. They usually have lower search volume, but the visitors they bring are far more likely to become enquiries. A page that ranks for a modest phrase searched by buyers beats a page that ranks for a popular phrase searched by students."
+          },
+          {
+            "type": "heading",
+            "text": "One page, one main keyword"
+          },
+          {
+            "type": "paragraph",
+            "text": "A common mistake is stuffing every keyword onto the homepage and hoping Google sorts it out. It rarely does. Each important phrase deserves its own page, or at least its own clearly headed section, so the title, headings and text all point in the same direction. When two of your own pages chase the same phrase, they compete with each other and both can lose."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before writing anything new, map what you already have. List your pages and the one phrase each should own. Gaps in that map are your content plan: a service with no page, a city you serve but never mention, a question customers ask every week that your site never answers."
+          },
+          {
+            "type": "heading",
+            "text": "Check that the page matches the search"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ranking is only half the job. When someone clicks, the page must confirm in seconds that they are in the right place. Use their words in the title and first lines, show the service or product clearly, state where you work, and make the next step obvious. If visitors land and immediately leave because the page talks about something else, the keyword was right and the page was wrong."
+          },
+          {
+            "type": "paragraph",
+            "text": "Finally, review the list every few months. Customers change how they search as products, prices and habits change. A short, honest keyword list that you actually maintain will keep bringing the right people, while a long list built once and forgotten slowly stops matching anyone."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Want help finding the phrases your customers really search, and which pages should own them? Tell us about your business via "
+              },
+              {
+                "text": "our contact page",
+                "href": "/contact.html"
+              },
+              {
+                "text": " and we will look at your current pages together."
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "title": "Choisir les mots-clés que vos clients cherchent",
+        "excerpt": "Arrêtez de deviner. Une méthode simple pour trouver les mots exacts que vos clients tapent sur Google, et ceux qui méritent une page en premier.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La plupart des petites entreprises choisissent leurs mots-clés comme elles se décrivent elles-mêmes : le nom de leur métier, le terme technique de leur service, ou la formule qui sonne bien sur une brochure. Les clients cherchent rarement ainsi. Ils tapent le problème qu'ils ont, le produit qu'ils veulent, et souvent l'endroit où ils le veulent. Si vos pages utilisent votre vocabulaire au lieu du leur, Google a peu de raisons de vous montrer."
+          },
+          {
+            "type": "paragraph",
+            "text": "La bonne nouvelle, c'est qu'il ne faut pas d'outils coûteux pour corriger cela. Il vous faut une courte liste d'expressions réelles, classées selon la proximité de chaque internaute avec l'achat, et une page claire pour chaque expression qui compte. Voici une méthode pratique pour construire cette liste."
+          },
+          {
+            "type": "heading",
+            "text": "Commencez par les mots que vos clients utilisent déjà"
+          },
+          {
+            "type": "paragraph",
+            "text": "Votre meilleure recherche de mots-clés se trouve déjà dans votre boîte mail et vos conversations. Relisez vos vingt dernières demandes, avis et messages, et notez les mots exacts des gens. Demandent-ils un « site pour ma boutique » ou une « plateforme web » ? Disent-ils « quelqu'un pour gérer ma page Facebook » plutôt que « community management » ? Ces expressions du quotidien sont généralement plus proches des vraies recherches que le jargon du métier."
+          },
+          {
+            "type": "paragraph",
+            "text": "Interrogez aussi votre équipe. La personne qui répond au téléphone entend comment les clients décrivent leurs besoins avant que quiconque ait poli la formulation. Notez ces phrases exactement comme elles sont dites, même les maladroites. Capturez d'abord le langage brut."
+          },
+          {
+            "type": "heading",
+            "text": "Laissez Google finir la phrase"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ouvrez Google et commencez à taper une expression qu'un client pourrait utiliser, puis arrêtez-vous et lisez les suggestions. L'autocomplétion est construite à partir de ce que de très nombreuses personnes cherchent réellement : c'est une fenêtre gratuite sur la demande réelle. Essayez des variantes : votre service seul, votre service plus votre ville, et votre service plus des mots comme « prix », « près de moi », « meilleur » ou « comment »."
+          },
+          {
+            "type": "paragraph",
+            "text": "Descendez aussi en bas de la page de résultats. La section des recherches associées montre les expressions voisines que les gens essaient quand la première recherche ne les satisfait pas. Chacune peut devenir une page, une section d'une page existante ou un article de blog. Notez-les toutes avant de les juger : une expression qui semble petite peut quand même apporter des visiteurs prêts à acheter."
+          },
+          {
+            "type": "heading",
+            "text": "Séparez les curieux des acheteurs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tous les mots-clés ne méritent pas le même effort. Quelqu'un qui cherche « c'est quoi le SEO » est en train d'apprendre. Quelqu'un qui cherche « agence SEO pour PME » compare des prestataires. Quelqu'un qui cherche « services SEO Douala » ou ajoute « prix » est proche d'une décision. Les trois peuvent être utiles, mais ils demandent des pages différentes et rapportent à des rythmes différents."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Recherches d'apprentissage : répondez par un article utile qui crée la confiance.",
+              "Recherches de comparaison : répondez par une page de service claire qui explique à qui elle s'adresse et ce qui se passe ensuite.",
+              "Recherches d'achat : répondez par l'offre exacte, la zone que vous servez et un moyen simple de vous contacter."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si votre budget et votre temps sont limités, commencez par les expressions d'achat et de comparaison. Leur volume de recherche est souvent plus faible, mais les visiteurs qu'elles apportent ont beaucoup plus de chances de devenir des demandes. Une page bien classée sur une expression modeste cherchée par des acheteurs vaut mieux qu'une page bien classée sur une expression populaire cherchée par des étudiants."
+          },
+          {
+            "type": "heading",
+            "text": "Une page, un mot-clé principal"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une erreur fréquente consiste à entasser tous les mots-clés sur la page d'accueil en espérant que Google s'y retrouve. Il le fait rarement. Chaque expression importante mérite sa propre page, ou au moins sa propre section clairement titrée, afin que le titre, les sous-titres et le texte pointent tous dans la même direction. Quand deux de vos pages visent la même expression, elles se concurrencent et toutes les deux peuvent perdre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avant d'écrire quoi que ce soit de nouveau, cartographiez ce que vous avez déjà. Listez vos pages et l'expression unique que chacune doit porter. Les trous dans cette carte sont votre plan de contenu : un service sans page, une ville que vous servez mais ne mentionnez jamais, une question que les clients posent chaque semaine et à laquelle votre site ne répond jamais."
+          },
+          {
+            "type": "heading",
+            "text": "Vérifiez que la page correspond à la recherche"
+          },
+          {
+            "type": "paragraph",
+            "text": "Être bien classé n'est que la moitié du travail. Quand quelqu'un clique, la page doit confirmer en quelques secondes qu'il est au bon endroit. Utilisez ses mots dans le titre et les premières lignes, montrez clairement le service ou le produit, indiquez où vous travaillez et rendez l'étape suivante évidente. Si les visiteurs arrivent et repartent aussitôt parce que la page parle d'autre chose, le mot-clé était bon et la page était mauvaise."
+          },
+          {
+            "type": "paragraph",
+            "text": "Enfin, revoyez la liste tous les quelques mois. Les clients changent leur façon de chercher à mesure que les produits, les prix et les habitudes évoluent. Une liste courte et honnête, que vous entretenez vraiment, continuera d'apporter les bonnes personnes, tandis qu'une longue liste construite une fois puis oubliée finit par ne plus correspondre à personne."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Vous voulez de l'aide pour trouver les expressions que vos clients cherchent vraiment, et les pages qui doivent les porter ? Parlez-nous de votre activité via "
+              },
+              {
+                "text": "notre page de contact",
+                "href": "/contact.html"
+              },
+              {
+                "text": " et nous regarderons vos pages actuelles ensemble."
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
