@@ -6478,5 +6478,249 @@
         ]
       }
     }
+  },
+  {
+    "slug": "how-to-track-where-your-customers-come-from",
+    "date": "2026-12-23",
+    "category": "data",
+    "image": "",
+    "translations": {
+      "en": {
+        "title": "How to Track Where Your Customers Come From",
+        "excerpt": "Which channel really brings you buyers: Google, social media, WhatsApp or walk-ins? A simple tracking habit any small business can start this week.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Most small businesses spend money and time in several places at once: a Facebook page, Google, WhatsApp, flyers, a website, maybe some advertising. Then comes the hard question: which of these actually brings customers? If you cannot answer it, every marketing decision is a guess, and guesses are expensive when the budget is small."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tracking where your customers come from does not require complicated software. It is mostly a habit: asking one question consistently, writing the answer down in the same place, and reviewing the numbers once a month. Here is a practical way to set it up, even if your business is just you and a phone."
+          },
+          {
+            "type": "heading",
+            "text": "Start with one question at every sale"
+          },
+          {
+            "type": "paragraph",
+            "text": "The simplest tracking tool is a question: “How did you hear about us?” Ask it when a new customer messages you, calls, or walks in, and record the answer before you forget. The important part is not the question itself, it is using the same short list of answers every time, so the results can be compared month after month."
+          },
+          {
+            "type": "paragraph",
+            "text": "For most small businesses, a list like this is enough:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Google search or Google Maps",
+              "Facebook or Instagram",
+              "WhatsApp or a recommendation from someone",
+              "Walked past the shop or saw a sign",
+              "Repeat customer",
+              "Other"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Keep the list short. If you create twenty categories, nobody will fill them in properly. Six clear options, used every day, beat a perfect system that gets abandoned after a week. A notebook, a spreadsheet, or a note in your phone all work, as long as the date and the source are written down together."
+          },
+          {
+            "type": "heading",
+            "text": "Give every channel its own door"
+          },
+          {
+            "type": "paragraph",
+            "text": "Asking works, but customers forget, and some will just say “online.” You can make the answer automatic by giving each channel its own way in. A QR code displayed in the shop that opens your WhatsApp, a different link in your Instagram profile than the one in your Facebook posts, or a simple code word mentioned only in one advert all tell you where a person came from without asking."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you have a website, tagged links do the same job. Adding a short label to the end of a link, such as the name of the platform you posted it on, lets your website statistics show which post or advert sent each visitor. You do not need to be technical to use this: the principle is simply one link per channel, never the same link everywhere."
+          },
+          {
+            "type": "heading",
+            "text": "Connect enquiries to sales, not just clicks"
+          },
+          {
+            "type": "paragraph",
+            "text": "Likes, views and clicks feel good, but they do not pay rent. A channel that brings fifty messages and no buyers is worth less than one that brings five messages and three sales. That is why tracking should follow the customer all the way to the purchase, not stop at the first click."
+          },
+          {
+            "type": "paragraph",
+            "text": "A simple record with four columns is enough: the date, where the customer came from, whether they bought, and roughly how much they spent. After a few weeks, patterns appear. You may find that Google brings fewer people but they arrive ready to buy, while social media brings many questions that rarely become orders. That kind of insight changes where your time should go."
+          },
+          {
+            "type": "heading",
+            "text": "Review monthly, and cut with care"
+          },
+          {
+            "type": "paragraph",
+            "text": "Once a month, add up each source: how many enquiries it brought, how many became sales, and what those sales were worth. Then compare that with what the channel costs you in money and in hours. A free channel that eats ten hours a week is not really free."
+          },
+          {
+            "type": "paragraph",
+            "text": "Be careful with small numbers, though. One quiet week does not prove a channel is dead, and some channels, like Google search, build up slowly and then keep working. Look at trends over two or three months before you stop something, and when you find a channel that clearly works, put a little more effort there before trying something new."
+          },
+          {
+            "type": "heading",
+            "text": "Mistakes that make tracking useless"
+          },
+          {
+            "type": "paragraph",
+            "text": "Most tracking systems fail for boring reasons, not technical ones. Watch out for these:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Changing the categories every month, so nothing can be compared",
+              "Recording only successful sales and never the enquiries that went nowhere",
+              "Forgetting to ask during busy periods, exactly when the data matters most",
+              "Counting a repeat customer as a new customer from the latest advert",
+              "Writing the source down without a date, so trends are impossible to see"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "None of this needs to be perfect. Even rough, honest numbers will tell you more than memory does, because memory remembers the loudest customer, not the most profitable channel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Start this week with the question and the short list. In a month you will know something most of your competitors do not: exactly which of your efforts deserve more of your budget, and which ones you can quietly let go."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Want help setting up simple tracking for your website, social media and WhatsApp? Tell us how customers reach you today via "
+              },
+              {
+                "text": "our contact page",
+                "href": "/contact.html"
+              },
+              {
+                "text": " and we will help you put the pieces in place."
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "title": "Comment savoir d'où viennent vos clients",
+        "excerpt": "Quel canal vous amène vraiment des acheteurs : Google, les réseaux sociaux, WhatsApp ou le passage ? Une habitude de suivi simple à lancer cette semaine.",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La plupart des petites entreprises dépensent du temps et de l'argent à plusieurs endroits à la fois : une page Facebook, Google, WhatsApp, des flyers, un site web, parfois un peu de publicité. Puis vient la question difficile : lequel de ces canaux amène vraiment des clients ? Si vous ne pouvez pas y répondre, chaque décision marketing est un pari, et les paris coûtent cher quand le budget est petit."
+          },
+          {
+            "type": "paragraph",
+            "text": "Suivre l'origine de vos clients ne demande pas de logiciel compliqué. C'est surtout une habitude : poser une question de façon régulière, noter la réponse toujours au même endroit, et regarder les chiffres une fois par mois. Voici une méthode pratique pour vous lancer, même si votre entreprise, c'est vous et un téléphone."
+          },
+          {
+            "type": "heading",
+            "text": "Commencez par une question à chaque vente"
+          },
+          {
+            "type": "paragraph",
+            "text": "L'outil de suivi le plus simple est une question : « Comment avez-vous entendu parler de nous ? » Posez-la quand un nouveau client vous écrit, vous appelle ou entre dans la boutique, et notez la réponse avant de l'oublier. L'essentiel n'est pas la question elle-même, c'est d'utiliser toujours la même courte liste de réponses, pour pouvoir comparer les résultats mois après mois."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour la plupart des petites entreprises, une liste comme celle-ci suffit :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Recherche Google ou Google Maps",
+              "Facebook ou Instagram",
+              "WhatsApp ou la recommandation de quelqu'un",
+              "Passage devant la boutique ou enseigne vue",
+              "Client fidèle qui revient",
+              "Autre"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Gardez la liste courte. Si vous créez vingt catégories, personne ne les remplira correctement. Six options claires, utilisées chaque jour, valent mieux qu'un système parfait abandonné après une semaine. Un cahier, un tableur ou une note dans votre téléphone conviennent, tant que la date et la source sont notées ensemble."
+          },
+          {
+            "type": "heading",
+            "text": "Donnez à chaque canal sa propre porte d'entrée"
+          },
+          {
+            "type": "paragraph",
+            "text": "Poser la question fonctionne, mais les clients oublient, et certains répondront simplement « sur internet ». Vous pouvez rendre la réponse automatique en donnant à chaque canal son propre accès. Un QR code affiché en boutique qui ouvre votre WhatsApp, un lien différent dans votre profil Instagram et dans vos publications Facebook, ou un simple mot-code mentionné dans une seule publicité vous disent d'où vient une personne sans avoir à demander."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous avez un site web, les liens étiquetés font le même travail. Ajouter une courte étiquette à la fin d'un lien, comme le nom de la plateforme où vous l'avez publié, permet à vos statistiques de montrer quelle publication ou quelle publicité a envoyé chaque visiteur. Pas besoin d'être technicien : le principe est simplement un lien par canal, jamais le même lien partout."
+          },
+          {
+            "type": "heading",
+            "text": "Reliez les demandes aux ventes, pas seulement aux clics"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les mentions J'aime, les vues et les clics font plaisir, mais ils ne paient pas le loyer. Un canal qui amène cinquante messages et aucun acheteur vaut moins qu'un canal qui amène cinq messages et trois ventes. C'est pourquoi le suivi doit accompagner le client jusqu'à l'achat, et pas s'arrêter au premier clic."
+          },
+          {
+            "type": "paragraph",
+            "text": "Un relevé simple à quatre colonnes suffit : la date, l'origine du client, s'il a acheté, et environ combien il a dépensé. Après quelques semaines, des tendances apparaissent. Vous découvrirez peut-être que Google amène moins de monde, mais des personnes prêtes à acheter, tandis que les réseaux sociaux amènent beaucoup de questions qui deviennent rarement des commandes. Ce type d'information change l'endroit où votre temps doit aller."
+          },
+          {
+            "type": "heading",
+            "text": "Faites le point chaque mois, et coupez avec prudence"
+          },
+          {
+            "type": "paragraph",
+            "text": "Une fois par mois, additionnez chaque source : combien de demandes elle a amenées, combien sont devenues des ventes, et ce que ces ventes ont rapporté. Comparez ensuite avec ce que le canal vous coûte en argent et en heures. Un canal gratuit qui mange dix heures par semaine n'est pas vraiment gratuit."
+          },
+          {
+            "type": "paragraph",
+            "text": "Attention toutefois aux petits chiffres. Une semaine calme ne prouve pas qu'un canal est mort, et certains canaux, comme la recherche Google, se construisent lentement puis continuent de travailler. Regardez les tendances sur deux ou trois mois avant d'arrêter quelque chose, et quand vous trouvez un canal qui fonctionne clairement, mettez-y un peu plus d'effort avant d'essayer autre chose."
+          },
+          {
+            "type": "heading",
+            "text": "Les erreurs qui rendent le suivi inutile"
+          },
+          {
+            "type": "paragraph",
+            "text": "La plupart des systèmes de suivi échouent pour des raisons banales, pas techniques. Surveillez celles-ci :"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Changer les catégories chaque mois, si bien que rien n'est comparable",
+              "Noter seulement les ventes réussies, jamais les demandes sans suite",
+              "Oublier de poser la question pendant les périodes chargées, justement quand les données comptent le plus",
+              "Compter un client fidèle comme un nouveau client venu de la dernière publicité",
+              "Noter la source sans la date, ce qui rend les tendances impossibles à voir"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Rien de tout cela n'a besoin d'être parfait. Même des chiffres approximatifs mais honnêtes vous en diront plus que la mémoire, car la mémoire retient le client le plus bruyant, pas le canal le plus rentable."
+          },
+          {
+            "type": "paragraph",
+            "text": "Commencez cette semaine avec la question et la courte liste. Dans un mois, vous saurez quelque chose que la plupart de vos concurrents ignorent : exactement lesquels de vos efforts méritent davantage de votre budget, et lesquels vous pouvez abandonner en silence."
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Vous voulez de l'aide pour mettre en place un suivi simple de votre site web, de vos réseaux sociaux et de WhatsApp ? Dites-nous comment les clients vous trouvent aujourd'hui via "
+              },
+              {
+                "text": "notre page de contact",
+                "href": "/contact.html"
+              },
+              {
+                "text": " et nous vous aiderons à assembler les pièces."
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 ]
